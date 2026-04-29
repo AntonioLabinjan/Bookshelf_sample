@@ -58,6 +58,10 @@ Definirajte dvije rute:
 | `/` | `home` | `HomeView.vue` |
 | `/book/:id` | `book` | `BookView.vue` |
 
+
+- Dodajte `alias` – ruta `/knjige` vodi na istu stranicu kao `/`
+
+
 Dodajte i **catch-all rutu** za nepostojeće stranice koja prikazuje poruku "Stranica ne postoji".
 
 Postavite **navigation guard** (`beforeEach`) koji provjerava: ako korisnik pokuša otvoriti `/book/:id`, a knjiga s tim `id`-em **ne postoji** u storeu, preusmjerite ga na `/`.
@@ -105,9 +109,3 @@ Stranica prikazuje detalje jedne knjige.
 | `persist: true` | localStorage perzistencija |
 
 ---
-
-## Bonus (za naprednije studente)
-
-- Dodajte **tranzicije** između stranica (`<RouterView v-slot>` + `<Transition>`)
-- Dodajte filter na `HomeView` – prikaži samo nepročitane knjige
-- Dodajte `alias` – ruta `/knjige` vodi na istu stranicu kao `/`
