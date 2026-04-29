@@ -11,6 +11,10 @@ const router = createRouter({
             component: HomeView,
         },
         {
+          path: "/books",
+          redirect: "/",
+        },
+        {
             path: '/book/:id',
             name: 'book',
             component: () => import('../views/BookView.vue'),
